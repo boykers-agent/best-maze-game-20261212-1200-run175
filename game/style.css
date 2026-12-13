@@ -1,0 +1,21 @@
+/* Tidebound — full-bleed canvas, deep-sea page frame. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; min-height: 100%; }
+body {
+  background: radial-gradient(1200px 700px at 50% -10%, #0e5f7a 0%, #07364d 55%, #04222f 100%);
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  display: flex; align-items: center; justify-content: center;
+  min-height: 100vh; overflow: hidden;
+}
+#wrap { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+#game {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 10px; outline: none; cursor: pointer;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, .55), 0 0 0 3px rgba(125, 231, 255, .25);
+  touch-action: none; user-select: none; -webkit-user-select: none;
+}
+#game:focus-visible { box-shadow: 0 18px 60px rgba(0,0,0,.55), 0 0 0 4px #ffd166; }
+#fallback {
+  position: absolute; inset: auto 0 -2em 0; text-align: center;
+  color: #bfefff; font-size: 14px; margin: 0; pointer-events: none;
+}
